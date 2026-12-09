@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblia de Auditoría de Sistemas · ITIL 4 e ISO/IEC 20000-1</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="marca">
+    <span class="sello">BA</span>
+    <div>
+      <h1>Biblia de Auditoría de Sistemas</h1>
+      <p>ITIL 4 · ISO/IEC 20000-1</p>
+    </div>
+  </div>
+  <nav class="marcos" id="marcos" aria-label="Filtrar por marco">
+    <button data-m="" class="on">Todo</button>
+    <button data-m="ITIL 4">ITIL 4</button>
+    <button data-m="ISO/IEC 20000-1">ISO 20000-1</button>
+  </nav>
+</header>
+
+<main class="escena">
+
+  <section class="asistente">
+    <div class="avatar" aria-hidden="true">
+      <svg viewBox="0 0 120 130" width="120" height="130">
+        <path d="M14 130c2-26 20-38 46-38s44 12 46 38z" fill="#1b8a8f" stroke="#25303b" stroke-width="3"/>
+        <path d="M60 94l-9 12 9 24 9-24z" fill="#fffdf7" stroke="#25303b" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M60 106l-4 5 4 14 4-14z" fill="#ee6c4d" stroke="#25303b" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="60" cy="52" r="32" fill="#f6c9a0" stroke="#25303b" stroke-width="3"/>
+        <path d="M28 48c0-22 14-32 32-32s32 10 32 32c-6-10-14-14-32-14S34 38 28 48z" fill="#3b2f2f" stroke="#25303b" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="47" cy="55" r="10" fill="#fffdf7" stroke="#25303b" stroke-width="3"/>
+        <circle cx="73" cy="55" r="10" fill="#fffdf7" stroke="#25303b" stroke-width="3"/>
+        <path d="M57 55h6" stroke="#25303b" stroke-width="3"/>
+        <circle cx="47" cy="56" r="3" fill="#25303b" class="ojo"/>
+        <circle cx="73" cy="56" r="3" fill="#25303b" class="ojo"/>
+        <path d="M49 72q11 9 22 0" fill="none" stroke="#25303b" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="99" cy="104" r="13" fill="#f4b942" stroke="#25303b" stroke-width="3"/>
+        <path d="M92 104l5 5 9-10" fill="none" stroke="#25303b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="globo pop" id="globo" role="status" aria-live="polite">
+      <div id="dialogo"></div>
+    </div>
+  </section>
+
+  <div class="buscador">
+    <div class="caja">
+      <input id="q" type="search" autocomplete="off" placeholder="Pregúntale al experto: un control, un numeral o una falla (ej. 8.6.1, SLA, sin aprobación)">
+      <div id="sugerencias"></div>
+    </div>
+    <button id="preguntar" type="button">Preguntar</button>
+  </div>
+
+  <section class="flotantes" id="flotantes" aria-label="Palabras clave sugeridas"></section>
+  <p class="todas">
+    <button id="verTodas" type="button" aria-expanded="false">Ver todas las palabras clave (<span id="total"></span>)</button>
+  </p>
+  <div class="panel-todas" id="panelTodas" hidden></div>
+
+  <div class="estado" id="estado"></div>
+  <section id="resultados"></section>
+
+</main>
+
+<footer class="pie-pagina">
+  <p>Desarrollado por: Oscar Hernández Cabrera, Gabriel Rojas García, José García Caleño, Héctor Andrés Rodríguez Sierra, Luis Miguel Betin Hernández, Juan David Manjarrez De La Hoz, Ricardo Alvarado Sánchez y Randy Jesús Romero.</p>
+  <p>2026</p>
+</footer>
+
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
