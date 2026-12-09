@@ -1,24 +1,18 @@
-# Biblia de Auditoría de Sistemas — ITIL 4 e ISO/IEC 20000-1
+-- Biblia de Auditoría de Sistemas — ITIL 4 e ISO/IEC 20000-1
 
-Aplicación web de consulta rápida para el auditor (Auditoría de Sistemas, Grupo __).
+Aplicación web de consulta rápida para el auditor (Auditoría de Sistemas, Grupo 6).
 Un asistente experto responde a cada búsqueda con la falla típica, su consecuencia y un consejo,
 y despliega la ficha completa (norma/numeral, objetivo de control, evidencia esperada, prueba
 recomendada y riesgo asociado). Las fichas permanecen ocultas hasta que se busca algo.
 
-## Cómo ejecutarla
+-- Cómo ejecutarla
 
-Requiere Python 3. No hay que instalar librerías.
 
-```bash
+```consola
 python app.py
 ```
 
-Se abre sola en el navegador (por defecto en http://127.0.0.1:8000).
-Para detenerla: `Ctrl + C` en la consola.
-
-También funciona abriendo `index.html` directamente en el navegador.
-
-## Estructura
+-- Estructura
 
 ```
 biblia-auditoria/
@@ -30,7 +24,7 @@ biblia-auditoria/
     └── app.js      asistente, buscador y palabras flotantes
 ```
 
-## Integrantes
+--- Integrantes
 
 - Oscar Hernández Cabrera
 - Gabriel Rojas García
